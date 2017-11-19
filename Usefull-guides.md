@@ -1,0 +1,1 @@
+[Read this article, about security.](https://www.owasp.org/index.php/Authentication_Cheat_Sheet#Email_address_as_a_User_ID)
